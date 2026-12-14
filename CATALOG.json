@@ -3,7 +3,7 @@
  "author": "Benjamin Graham",
  "generated": "December 13, 2026",
  "total_documents": 41,
- "total_stories": 75,
+ "total_stories": 79,
  "by_folder": {
   "01-books": 7,
   "02-articles-and-essays": 9,
@@ -1100,6 +1100,49 @@
    "summary": "Turned down by Graham, Buffett went to Merrill Lynch, where a woman put him in a little room to wait with a couple of other applicants.",
    "sources": [
     "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/05-interviews/2017-02-27-cnbc-squawk-box-becky-quick.md#L1068"
+   ]
+  },
+  {
+   "date": "1930s",
+   "episode": "Thursday subway rides with Irving Kahn",
+   "status": "Assistant's account · Financial History",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "As Graham's teaching assistant, Irving Kahn rode the subway with him from Wall Street to Columbia on Thursday afternoons for the two-hour evening class.",
+   "sources": [
+    "https://fhmagazine.org/financial-history-137-spring-2021/0172505001620735332/p27",
+    "https://investmentnews.com/?p=61203"
+   ]
+  },
+  {
+   "date": "1930s–50s",
+   "episode": "Students who took the class year after year",
+   "status": "Assistant's account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Kahn said many students retook Graham's course year after year for the stock ideas, and Graham didn't mind them profiting.",
+   "sources": [
+    "https://fhmagazine.org/financial-history-137-spring-2021/0172505001620735332/p28",
+    "https://www.gurufocus.com/news/534217/benjamin-graham-as-described-by-his-students-"
+   ]
+  },
+  {
+   "date": "1930s–50s",
+   "episode": "Helping colleagues anonymously",
+   "status": "Assistant's account · 1977 paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Kahn wrote that a colleague in need would always be helped by Graham, and always anonymously.",
+   "sources": [
+    "https://fhmagazine.org/financial-history-137-spring-2021/0172505001620735332/p28",
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "lifelong",
+   "episode": "Homer into Latin, Virgil into Greek",
+   "status": "University profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Columbia notes that one of Graham's hobbies was translating Homer into Latin and Virgil into Greek.",
+   "sources": [
+    "https://c250.columbia.edu/c250_celebrates/your_columbians/benjamin_graham.html"
    ]
   }
  ]

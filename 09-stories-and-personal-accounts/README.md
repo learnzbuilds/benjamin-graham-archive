@@ -8,13 +8,13 @@ Stories Buffett and Munger told about Graham link to the exact line of the sourc
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**75 episodes** across 3 sections.
+**79 episodes** across 3 sections.
 
 ## Sections
 
 - [Stories Buffett and Munger told about Graham (41)](#stories-buffett-and-munger-told-about-graham)
 - [Life episodes from reference works and reporting (15)](#life-episodes-from-reference-works-and-reporting)
-- [Small moments: neighbors, family, coworkers, chance meetings (19)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (23)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Buffett and Munger told about Graham
 
@@ -92,6 +92,9 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1920s | A patented slide rule built on triangles | Memorial paper · biography | Graham patented several versions of a simplified protractor and a circular slide rule; one design used similar triangles instead of logarithms. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) · [Book review](https://www.washingtonindependentreviewofbooks.com/bookreview/the-einstein-of-money-the-life-and-timeless-financial-wisdom-of-benjamin-gr) |
 | 1930s | Bored by product talk | Kahn's account via academic paper | Kahn recalled that Graham got bored when someone tried to tell him about a company's products; he wanted the numbers. | [Duke Journal of Economics paper](https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf) |
 | 1930s | A night-school student with no degree | Reference entry · academic paper | Walter Schloss never went to college; he took Graham's night course at the New York Institute of Finance and ended up working for him for nearly ten years. | [Duke Journal of Economics paper](https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf) · [Wikipedia](https://en.wikipedia.org/wiki/Walter_Schloss) |
+| 1930s | Thursday subway rides with Irving Kahn | Assistant's account · Financial History | As Graham's teaching assistant, Irving Kahn rode the subway with him from Wall Street to Columbia on Thursday afternoons for the two-hour evening class. | [Financial History magazine](https://fhmagazine.org/financial-history-137-spring-2021/0172505001620735332/p27) · [InvestmentNews](https://investmentnews.com/?p=61203) |
+| 1930s–50s | Students who took the class year after year | Assistant's account | Kahn said many students retook Graham's course year after year for the stock ideas, and Graham didn't mind them profiting. | [Financial History magazine](https://fhmagazine.org/financial-history-137-spring-2021/0172505001620735332/p28) · [GuruFocus](https://www.gurufocus.com/news/534217/benjamin-graham-as-described-by-his-students-) |
+| 1930s–50s | Helping colleagues anonymously | Assistant's account · 1977 paper | Kahn wrote that a colleague in need would always be helped by Graham, and always anonymously. | [Financial History magazine](https://fhmagazine.org/financial-history-137-spring-2021/0172505001620735332/p28) · [Kahn and Milne 1977 (PDF)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
 | 1931 | Hiring his student Irving Kahn | Memorial paper by Kahn | Around 1931 Graham made student Irving Kahn his assistant; Graham often held back his own answer in class and had teams of four or five students work the problem. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
 | 1940s | The blue-chip lunch and Lukens Steel | Firsthand account by Walter Schloss | Schloss remembered Graham sitting through a lunch where a man pitched blue chip after blue chip; asked at the end what he liked, Graham said they were buying Lukens Steel. | [Schloss reminiscence (PDF)](http://www.grahamanddoddsville.net/wordpress/Files/Gurus/Benjamin%20Graham/Graham%20-%20A%20Reminiscence%20-%20Schloss.pdf) |
 | 1950s | Translating a Spanish novel without studying Spanish | Memorial paper | Without formal Spanish, Graham translated a Spanish novel into English well enough that an American publisher took it. | [Kahn and Milne memorial (epdf)](https://epdf.pub/benjamin-graham-the-father-of-financial-analysis.html) |
@@ -104,4 +107,5 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1995 | 'Widely read and least followed' | Audience member's account | A former Graham student stood up at Berkshire and recalled Graham saying it never ceased to amaze him how widely he was read and how little he was followed. | [1995 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1995-berkshire-hathaway-annual-meeting.md#L1045) |
 | 1997 | 'Worth between 30 and 110' | Buffett's account | Buffett recalled a Graham passage on a stock judged worth somewhere between 30 and 110, and the question of how much good such a range does you. | [1997 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L851) |
 | 2011 | Kahn at 106 still pushing Storage and Stability | Firsthand account by a visitor | A blogger who lunched with Kahn at 106 said the old assistant kept urging him to read Graham's Storage and Stability. | [Graham and Doddsville blog](https://www.grahamanddoddsville.net/?cat=77) |
+| lifelong | Homer into Latin, Virgil into Greek | University profile | Columbia notes that one of Graham's hobbies was translating Homer into Latin and Virgil into Greek. | [Columbia 250](https://c250.columbia.edu/c250_celebrates/your_columbians/benjamin_graham.html) |
 | youth | Skier and tennis player | Memorial paper | In his early years Graham skied and played tennis. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
