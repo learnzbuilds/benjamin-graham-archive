@@ -3,7 +3,7 @@
  "author": "Benjamin Graham",
  "generated": "December 13, 2026",
  "total_documents": 41,
- "total_stories": 69,
+ "total_stories": 75,
  "by_folder": {
   "01-books": 7,
   "02-articles-and-essays": 9,
@@ -1040,6 +1040,66 @@
    "summary": "In his early years Graham skied and played tennis.",
    "sources": [
     "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "1994",
+   "episode": "Graham and Keynes wrote to each other",
+   "status": "Buffett's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Buffett told the meeting that Janet Lowe's Graham biography includes correspondence between Graham and John Maynard Keynes.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1994-berkshire-hathaway-annual-meeting.md#L1331"
+   ]
+  },
+  {
+   "date": "1995",
+   "episode": "'Widely read and least followed'",
+   "status": "Audience member's account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "A former Graham student stood up at Berkshire and recalled Graham saying it never ceased to amaze him how widely he was read and how little he was followed.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1995-berkshire-hathaway-annual-meeting.md#L1045"
+   ]
+  },
+  {
+   "date": "1997",
+   "episode": "'Worth between 30 and 110'",
+   "status": "Buffett's account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Buffett recalled a Graham passage on a stock judged worth somewhere between 30 and 110, and the question of how much good such a range does you.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L851"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Just being with him",
+   "status": "Buffett's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Even after reading all his books, Buffett said he gained a lot just going and being with Graham in person, and he copies that in his own teaching.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2009-berkshire-hathaway-annual-meeting.md#L449"
+   ]
+  },
+  {
+   "date": "1951-12-06",
+   "episode": "Buffett's first published pick names Ben",
+   "status": "Primary document",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In his 1951 'The Security I Like Best' column on GEICO, 21-year-old Buffett noted Graham had chaired its board since 1948.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/06-essays-and-op-eds/1951-12-06-the-security-i-like-best-geico.md#L54"
+   ]
+  },
+  {
+   "date": "1951",
+   "episode": "After Graham said no: the little room at Merrill Lynch",
+   "status": "Buffett's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Turned down by Graham, Buffett went to Merrill Lynch, where a woman put him in a little room to wait with a couple of other applicants.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/05-interviews/2017-02-27-cnbc-squawk-box-becky-quick.md#L1068"
    ]
   }
  ]

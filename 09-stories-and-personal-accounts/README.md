@@ -8,13 +8,13 @@ Stories Buffett and Munger told about Graham link to the exact line of the sourc
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**69 episodes** across 3 sections.
+**75 episodes** across 3 sections.
 
 ## Sections
 
 - [Stories Buffett and Munger told about Graham (41)](#stories-buffett-and-munger-told-about-graham)
 - [Life episodes from reference works and reporting (15)](#life-episodes-from-reference-works-and-reporting)
-- [Small moments: neighbors, family, coworkers, chance meetings (13)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (19)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Buffett and Munger told about Graham
 
@@ -95,7 +95,13 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1931 | Hiring his student Irving Kahn | Memorial paper by Kahn | Around 1931 Graham made student Irving Kahn his assistant; Graham often held back his own answer in class and had teams of four or five students work the problem. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
 | 1940s | The blue-chip lunch and Lukens Steel | Firsthand account by Walter Schloss | Schloss remembered Graham sitting through a lunch where a man pitched blue chip after blue chip; asked at the end what he liked, Graham said they were buying Lukens Steel. | [Schloss reminiscence (PDF)](http://www.grahamanddoddsville.net/wordpress/Files/Gurus/Benjamin%20Graham/Graham%20-%20A%20Reminiscence%20-%20Schloss.pdf) |
 | 1950s | Translating a Spanish novel without studying Spanish | Memorial paper | Without formal Spanish, Graham translated a Spanish novel into English well enough that an American publisher took it. | [Kahn and Milne memorial (epdf)](https://epdf.pub/benjamin-graham-the-father-of-financial-analysis.html) |
+| 1950s | Just being with him | Buffett's firsthand account | Even after reading all his books, Buffett said he gained a lot just going and being with Graham in person, and he copies that in his own teaching. | [2009 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2009-berkshire-hathaway-annual-meeting.md#L449) |
+| 1951 | After Graham said no: the little room at Merrill Lynch | Buffett's firsthand account | Turned down by Graham, Buffett went to Merrill Lynch, where a woman put him in a little room to wait with a couple of other applicants. | [CNBC 2017](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/05-interviews/2017-02-27-cnbc-squawk-box-becky-quick.md#L1068) |
+| 1951-12-06 | Buffett's first published pick names Ben | Primary document | In his 1951 'The Security I Like Best' column on GEICO, 21-year-old Buffett noted Graham had chaired its board since 1948. | [1951 column](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/06-essays-and-op-eds/1951-12-06-the-security-i-like-best-geico.md#L54) |
 | 1954 | Meeting Malou in France | Reporting · biography | When his son Newton died in France in 1954, Graham went over to handle arrangements and met Marie Louise 'Malou' Amingues; they later split the year between La Jolla and Aix-en-Provence. | [warrenbuffett.com article](https://www.warrenbuffett.com/did-buffetts-mentor-lead-an-unorthodox-life/) · [Lowe biography excerpt](https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street) |
 | 1970s | Buffett and Schloss go ask Ben | Firsthand account by Walter Schloss · Lowe biography | In a bad market Buffett said to Schloss, let's go out and see Ben and ask him what he'd do, and the two former employees visited their old boss. | [Lowe biography excerpt (Scribd)](https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street) |
+| 1994 | Graham and Keynes wrote to each other | Buffett's firsthand account | Buffett told the meeting that Janet Lowe's Graham biography includes correspondence between Graham and John Maynard Keynes. | [1994 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1994-berkshire-hathaway-annual-meeting.md#L1331) |
+| 1995 | 'Widely read and least followed' | Audience member's account | A former Graham student stood up at Berkshire and recalled Graham saying it never ceased to amaze him how widely he was read and how little he was followed. | [1995 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1995-berkshire-hathaway-annual-meeting.md#L1045) |
+| 1997 | 'Worth between 30 and 110' | Buffett's account | Buffett recalled a Graham passage on a stock judged worth somewhere between 30 and 110, and the question of how much good such a range does you. | [1997 meeting](https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L851) |
 | 2011 | Kahn at 106 still pushing Storage and Stability | Firsthand account by a visitor | A blogger who lunched with Kahn at 106 said the old assistant kept urging him to read Graham's Storage and Stability. | [Graham and Doddsville blog](https://www.grahamanddoddsville.net/?cat=77) |
 | youth | Skier and tennis player | Memorial paper | In his early years Graham skied and played tennis. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |

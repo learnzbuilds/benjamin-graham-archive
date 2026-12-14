@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-41 indexed documents and 69 stories. Generated December 13, 2026.
+41 indexed documents and 75 stories. Generated December 13, 2026.
 
 ## Books by Graham (1934–1996) (7)
 
@@ -80,6 +80,6 @@
 | 1948-01-01 | [Buying half of GEICO](07-graham-newman/1948-01-01-buying-half-of-geico.md) | record | [IFA](https://www.ifa.com/articles/impact_geico_benjamin_graham_warren_buffett_luck_gecko[2]) |
 | 1956-01-01 | [Graham-Newman winds up](07-graham-newman/1956-01-01-graham-newman-winds-up.md) | record | [Motley Fool](https://www.fool.com/investing/how-to-invest/famous-investors/benjamin-graham) |
 
-## Stories (69)
+## Stories (75)
 
 See [09-stories-and-personal-accounts/README.md](09-stories-and-personal-accounts/README.md).
