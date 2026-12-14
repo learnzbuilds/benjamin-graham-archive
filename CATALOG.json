@@ -1,0 +1,913 @@
+{
+ "name": "Benjamin Graham Archive",
+ "author": "Benjamin Graham",
+ "generated": "December 13, 2026",
+ "total_documents": 41,
+ "total_stories": 56,
+ "by_folder": {
+  "01-books": 7,
+  "02-articles-and-essays": 9,
+  "03-lectures-and-speeches": 12,
+  "04-testimony": 1,
+  "05-interviews": 2,
+  "06-works-about-graham": 6,
+  "07-graham-newman": 4
+ },
+ "documents": [
+  {
+   "title": "The Benjamin Graham Joint Account",
+   "date": "1926-01-01",
+   "category": "record",
+   "source": "Motley Fool",
+   "url": "https://www.fool.com/investing/value/2006/05/02/2-things-i-learned-from-benjamin-graham.aspx",
+   "path": "07-graham-newman/1926-01-01-the-benjamin-graham-joint-account.md"
+  },
+  {
+   "title": "Inflated Treasuries and Deflated Stockholders (Forbes, part 1)",
+   "date": "1932-06-01",
+   "category": "article",
+   "source": "Hedge Fund Alpha reprint",
+   "url": "https://hedgefundalpha.com/strategies/benjamin-graham-old-articles/",
+   "path": "02-articles-and-essays/1932-06-01-inflated-treasuries-and-deflated-stockholders-forbes-part-1.md"
+  },
+  {
+   "title": "Should Rich Corporations Return Stockholders' Cash? (Forbes, part 2)",
+   "date": "1932-06-15",
+   "category": "article",
+   "source": "Hedge Fund Alpha reprint",
+   "url": "https://hedgefundalpha.com/strategies/benjamin-graham-old-articles/",
+   "path": "02-articles-and-essays/1932-06-15-should-rich-corporations-return-stockholders-cash-forbes-part-2.md"
+  },
+  {
+   "title": "Should Rich but Losing Corporations Be Liquidated? (Forbes, part 3)",
+   "date": "1932-07-01",
+   "category": "article",
+   "source": "Hedge Fund Alpha reprint",
+   "url": "https://hedgefundalpha.com/strategies/benjamin-graham-old-articles/",
+   "path": "02-articles-and-essays/1932-07-01-should-rich-but-losing-corporations-be-liquidated-forbes-part-3.md"
+  },
+  {
+   "title": "Security Analysis (with David Dodd)",
+   "date": "1934-01-01",
+   "category": "book",
+   "source": "Wikipedia",
+   "url": "https://www.Wikipedia.com/wiki/Benjamin_Graham",
+   "path": "01-books/1934-01-01-security-analysis-with-david-dodd.md"
+  },
+  {
+   "title": "Graham-Newman Corporation launched",
+   "date": "1936-01-01",
+   "category": "record",
+   "source": "Martin Capital commentary",
+   "url": "https://es.scribd.com/document/243873084/Martin-Capital-Management-Q3-2014-Commentary",
+   "path": "07-graham-newman/1936-01-01-graham-newman-corporation-launched.md"
+  },
+  {
+   "title": "The Interpretation of Financial Statements (with Spencer Meredith)",
+   "date": "1937-01-01",
+   "category": "book",
+   "source": "Ivey Ben Graham Centre bibliography",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "01-books/1937-01-01-the-interpretation-of-financial-statements-with-spencer-meredith.md"
+  },
+  {
+   "title": "Storage and Stability",
+   "date": "1937-01-02",
+   "category": "book",
+   "source": "Ivey Ben Graham Centre bibliography",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "01-books/1937-01-02-storage-and-stability.md"
+  },
+  {
+   "title": "World Commodities and World Currency",
+   "date": "1944-01-01",
+   "category": "book",
+   "source": "Ivey Ben Graham Centre bibliography",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "01-books/1944-01-01-world-commodities-and-world-currency.md"
+  },
+  {
+   "title": "The Hippocratic Method in Security Analysis",
+   "date": "1946-04-01",
+   "category": "article",
+   "source": "Financial Analysts Journal (bibliography)",
+   "url": "https://m.zhangyue.com/readbook/12683256/24.html?p2=10121",
+   "path": "02-articles-and-essays/1946-04-01-the-hippocratic-method-in-security-analysis.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 1",
+   "date": "1946-09-01",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture1.pdf",
+   "path": "03-lectures-and-speeches/1946-09-01-current-problems-in-security-analysis-lecture-1.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 2",
+   "date": "1946-09-15",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture2.pdf",
+   "path": "03-lectures-and-speeches/1946-09-15-current-problems-in-security-analysis-lecture-2.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 3",
+   "date": "1946-10-01",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture3.pdf",
+   "path": "03-lectures-and-speeches/1946-10-01-current-problems-in-security-analysis-lecture-3.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 4",
+   "date": "1946-10-15",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture4.pdf",
+   "path": "03-lectures-and-speeches/1946-10-15-current-problems-in-security-analysis-lecture-4.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 5",
+   "date": "1946-11-01",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture5.pdf",
+   "path": "03-lectures-and-speeches/1946-11-01-current-problems-in-security-analysis-lecture-5.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 6",
+   "date": "1946-11-15",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture6.pdf",
+   "path": "03-lectures-and-speeches/1946-11-15-current-problems-in-security-analysis-lecture-6.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 7",
+   "date": "1946-12-01",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture7.pdf",
+   "path": "03-lectures-and-speeches/1946-12-01-current-problems-in-security-analysis-lecture-7.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 8",
+   "date": "1946-12-15",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture8.pdf",
+   "path": "03-lectures-and-speeches/1946-12-15-current-problems-in-security-analysis-lecture-8.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 9",
+   "date": "1947-01-15",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture9.pdf",
+   "path": "03-lectures-and-speeches/1947-01-15-current-problems-in-security-analysis-lecture-9.md"
+  },
+  {
+   "title": "Current Problems in Security Analysis, Lecture 10",
+   "date": "1947-02-01",
+   "category": "lecture",
+   "source": "Columbia Business School PDF",
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture10.pdf",
+   "path": "03-lectures-and-speeches/1947-02-01-current-problems-in-security-analysis-lecture-10.md"
+  },
+  {
+   "title": "Buying half of GEICO",
+   "date": "1948-01-01",
+   "category": "record",
+   "source": "IFA",
+   "url": "https://www.ifa.com/articles/impact_geico_benjamin_graham_warren_buffett_luck_gecko[2]",
+   "path": "07-graham-newman/1948-01-01-buying-half-of-geico.md"
+  },
+  {
+   "title": "The Intelligent Investor",
+   "date": "1949-01-01",
+   "category": "book",
+   "source": "Wikipedia",
+   "url": "https://www.Wikipedia.com/wiki/Benjamin_Graham",
+   "path": "01-books/1949-01-01-the-intelligent-investor.md"
+  },
+  {
+   "title": "Stock Dividends: An Analysis of Some of the Problems (Barron's)",
+   "date": "1953-08-03",
+   "category": "article",
+   "source": "Ivey Ben Graham Centre",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "02-articles-and-essays/1953-08-03-stock-dividends-an-analysis-of-some-of-the-problems-barron-s.md"
+  },
+  {
+   "title": "Testimony on the Stock Market Study (Senate Banking and Currency Committee)",
+   "date": "1955-03-11",
+   "category": "testimony",
+   "source": "Novel Investor excerpt",
+   "url": "https://novelinvestor.com/graham-mysteries-stock-market/",
+   "path": "04-testimony/1955-03-11-testimony-on-the-stock-market-study-senate-banking-and-currency-committee.md"
+  },
+  {
+   "title": "Graham-Newman winds up",
+   "date": "1956-01-01",
+   "category": "record",
+   "source": "Motley Fool",
+   "url": "https://www.fool.com/investing/how-to-invest/famous-investors/benjamin-graham",
+   "path": "07-graham-newman/1956-01-01-graham-newman-winds-up.md"
+  },
+  {
+   "title": "The New Speculation in Common Stocks",
+   "date": "1958-06-01",
+   "category": "article",
+   "source": "Ivey Ben Graham Centre",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "02-articles-and-essays/1958-06-01-the-new-speculation-in-common-stocks.md"
+  },
+  {
+   "title": "Securities in an Insecure World (San Francisco Town Hall)",
+   "date": "1963-11-15",
+   "category": "speech",
+   "source": "Jason Zweig",
+   "url": "https://jasonzweig.com/?p=3459",
+   "path": "03-lectures-and-speeches/1963-11-15-securities-in-an-insecure-world-san-francisco-town-hall.md"
+  },
+  {
+   "title": "The Ethics of American Capitalism",
+   "date": "1964-01-01",
+   "category": "essay",
+   "source": "Ivey Ben Graham Centre",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "02-articles-and-essays/1964-01-01-the-ethics-of-american-capitalism.md"
+  },
+  {
+   "title": "The Renaissance of Value (Financial Analysts Research Foundation seminar)",
+   "date": "1974-09-18",
+   "category": "speech",
+   "source": "Ivey Ben Graham Centre",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "03-lectures-and-speeches/1974-09-18-the-renaissance-of-value-financial-analysts-research-foundation-seminar.md"
+  },
+  {
+   "title": "Proposals for an International Commodity-Reserve Currency",
+   "date": "1975-01-01",
+   "category": "essay",
+   "source": "Ivey Ben Graham Centre",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "02-articles-and-essays/1975-01-01-proposals-for-an-international-commodity-reserve-currency.md"
+  },
+  {
+   "title": "An Hour with Mr. Graham (Hartman L. Butler Jr.)",
+   "date": "1976-03-06",
+   "category": "interview",
+   "source": "Financial Analysts Research Foundation memorial paper",
+   "url": "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+   "path": "05-interviews/1976-03-06-an-hour-with-mr-graham-hartman-l-butler-jr.md"
+  },
+  {
+   "title": "The Simplest Way to Select Bargain Stocks (Medical Economics)",
+   "date": "1976-06-01",
+   "category": "article",
+   "source": "Ivey Ben Graham Centre",
+   "url": "https://www.ivey.uwo.ca/bengrahaminvesting/resources/ben-graham-collection/",
+   "path": "02-articles-and-essays/1976-06-01-the-simplest-way-to-select-bargain-stocks-medical-economics.md"
+  },
+  {
+   "title": "A Conversation with Benjamin Graham (Financial Analysts Journal)",
+   "date": "1976-09-01",
+   "category": "interview",
+   "source": "Seeking Alpha excerpt",
+   "url": "https://seekingalpha.com/article/3999122-important-financial-interview-never-read",
+   "path": "05-interviews/1976-09-01-a-conversation-with-benjamin-graham-financial-analysts-journal.md"
+  },
+  {
+   "title": "Benjamin Graham, by Warren Buffett (Financial Analysts Journal)",
+   "date": "1976-11-01",
+   "category": "profile",
+   "source": "Bibliographic citation",
+   "url": "https://m.zhangyue.com/readbook/12683256/24.html?p2=104111",
+   "path": "06-works-about-graham/1976-11-01-benjamin-graham-by-warren-buffett-financial-analysts-journal.md"
+  },
+  {
+   "title": "Benjamin Graham: The Father of Financial Analysis (Irving Kahn and Robert Milne)",
+   "date": "1977-01-01",
+   "category": "profile",
+   "source": "Ivey PDF",
+   "url": "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+   "path": "06-works-about-graham/1977-01-01-benjamin-graham-the-father-of-financial-analysis-irving-kahn-and-robert-milne.md"
+  },
+  {
+   "title": "Benjamin Graham's Last Will and Testament (Forbes, Paul Blustein)",
+   "date": "1977-08-01",
+   "category": "profile",
+   "source": "Bibliographic citation",
+   "url": "https://m.zhangyue.com/readbook/12683256/24.html?p2=104111",
+   "path": "06-works-about-graham/1977-08-01-benjamin-graham-s-last-will-and-testament-forbes-paul-blustein.md"
+  },
+  {
+   "title": "The Superinvestors of Graham-and-Doddsville (Warren Buffett)",
+   "date": "1984-05-17",
+   "category": "essay",
+   "source": "warren-buffett-archive (full text)",
+   "url": "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/06-essays-and-op-eds/1984-05-17-the-superinvestors-of-graham-and-doddsville.md",
+   "path": "06-works-about-graham/1984-05-17-the-superinvestors-of-graham-and-doddsville-warren-buffett.md"
+  },
+  {
+   "title": "Benjamin Graham: The Memoirs of the Dean of Wall Street",
+   "date": "1996-01-01",
+   "category": "book",
+   "source": "Martin Capital commentary citing the memoirs",
+   "url": "https://es.scribd.com/document/243873084/Martin-Capital-Management-Q3-2014-Commentary",
+   "path": "01-books/1996-01-01-benjamin-graham-the-memoirs-of-the-dean-of-wall-street.md"
+  },
+  {
+   "title": "The Rediscovered Benjamin Graham (ed. Janet Lowe)",
+   "date": "1999-01-01",
+   "category": "book",
+   "source": "Wiley",
+   "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-rediscovered-benjamin-graham-978-0-471-24472-1",
+   "path": "01-books/1999-01-01-the-rediscovered-benjamin-graham-ed-janet-lowe.md"
+  },
+  {
+   "title": "Financial History magazine on Graham, Dodd and Graham-Newman",
+   "date": "2020-06-01",
+   "category": "profile",
+   "source": "Financial History magazine",
+   "url": "https://fhmagazine.org/financial-history-134-summer-2020/0850549001596540706/p15",
+   "path": "06-works-about-graham/2020-06-01-financial-history-magazine-on-graham-dodd-and-graham-newman.md"
+  },
+  {
+   "title": "Benjamin Graham papers, 1927–2021 (Columbia University Libraries)",
+   "date": "2021-01-01",
+   "category": "archive",
+   "source": "Columbia finding aid",
+   "url": "https://findingaids.library.columbia.edu/archives/cul-17325026",
+   "path": "06-works-about-graham/2021-01-01-benjamin-graham-papers-1927-2021-columbia-university-libraries.md"
+  }
+ ],
+ "stories": [
+  {
+   "date": "1986-02-28",
+   "episode": "The oil prospector in heaven",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett retold Graham's joke about an oil man who gets into heaven by shouting that oil was found in hell, then follows the crowd down there himself, to explain herd behavior among professionals.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1985-berkshire-hathaway-shareholder-letter.md#L41"
+   ]
+  },
+  {
+   "date": "1988-02-29",
+   "episode": "Introducing Mr. Market",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett set out Graham's parable of Mr. Market, the moody partner who offers to buy or sell every day, as the right attitude toward price swings.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1987-berkshire-hathaway-shareholder-letter.md#L216"
+   ]
+  },
+  {
+   "date": "1989-02-28",
+   "episode": "The Rockwood cocoa arbitrage",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "At 24, working for Graham-Newman, Buffett took part in a cocoa-bean exchange offer by Rockwood & Co. and bought the shares himself.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1988-berkshire-hathaway-shareholder-letter.md#L282"
+   ]
+  },
+  {
+   "date": "1989-02-28",
+   "episode": "Studying 30 years of Graham-Newman arbitrage",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett studied Graham-Newman's arbitrage results from 1926 to 1956, found about 20% a year unleveraged, and kept applying the method.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1988-berkshire-hathaway-shareholder-letter.md#L344"
+   ]
+  },
+  {
+   "date": "1989-02-28",
+   "episode": "Dave Dodd's personal encouragement",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "On Dodd's death, Buffett said Graham's co-author encouraged and educated him from his first day at Columbia and kept writing to him for decades.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1988-berkshire-hathaway-shareholder-letter.md#L380"
+   ]
+  },
+  {
+   "date": "1996-03-01",
+   "episode": "Looking Graham up in Who's Who",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "As a student Buffett looked up his hero in Who's Who, saw he chaired GEICO, and took a train to Washington on a Saturday to learn about it.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1995-berkshire-hathaway-shareholder-letter.md#L104"
+   ]
+  },
+  {
+   "date": "1996-03-01",
+   "episode": "Four hours with Lorimer Davidson",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "With only his status as Graham's student as a credential, Buffett got a half-day lesson on insurance from GEICO's Davy Davidson.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1995-berkshire-hathaway-shareholder-letter.md#L108"
+   ]
+  },
+  {
+   "date": "1998-03-01",
+   "episode": "A $10,000 idea in Graham's class",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "In 1951, while in Graham's class, a single idea gave Buffett a $10,000 gain that doubled his year's performance.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/1997-berkshire-hathaway-shareholder-letter.md#L55"
+   ]
+  },
+  {
+   "date": "2001-02-28",
+   "episode": "Fifty years since entering Graham's class",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett marked the anniversary of joining Graham's class, saying his results had been only average until then.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/2000-berkshire-hathaway-shareholder-letter.md#L412"
+   ]
+  },
+  {
+   "date": "2002-02-28",
+   "episode": "One of five employees at Graham-Newman",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett recalled being one of five staff at Graham-Newman in 1955 when it controlled Philadelphia and Reading Coal and Iron, where much of his own money sat.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/2001-berkshire-hathaway-shareholder-letter.md#L73"
+   ]
+  },
+  {
+   "date": "2002-02-28",
+   "episode": "Acme Boot, bought just before he left",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "P&R's second acquisition, Acme Boot, closed just before Buffett left Graham-Newman in spring 1956.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/2001-berkshire-hathaway-shareholder-letter.md#L89"
+   ]
+  },
+  {
+   "date": "2011-02-26",
+   "episode": "Choosing Columbia for one weekly class",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett went to Columbia at 20 only because Graham taught a once-a-week class there.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/2010-berkshire-hathaway-shareholder-letter.md#L178"
+   ]
+  },
+  {
+   "date": "2015-02-28",
+   "episode": "Cigar butts that worked",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said most of his early gains came from mediocre companies bought at bargain prices, the technique Graham taught him.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/02-shareholder-letters/2014-berkshire-hathaway-shareholder-letter.md#L571"
+   ]
+  },
+  {
+   "date": "1995",
+   "episode": "A $12 million pool",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett explained that Graham-Newman and its sister partnership together held about $12 million, so Graham could buy small machine-tool companies that big money could not.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1995-berkshire-hathaway-annual-meeting.md#L785"
+   ]
+  },
+  {
+   "date": "1997",
+   "episode": "How Graham got GEICO",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said GEICO's stock was hawked to big insurers for six months in 1948 after a backer died, and Graham-Newman ended up buying it.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L1191"
+   ]
+  },
+  {
+   "date": "1997",
+   "episode": "Never visiting management",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett recalled that in 21 months at Graham-Newman he never visited a company's management, because Graham wanted a method anyone could use from books.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L1269"
+   ]
+  },
+  {
+   "date": "1997",
+   "episode": "Munger on the protégé and the teacher",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Munger said Buffett was Graham's best student in thirty years at Columbia and described watching him move past Graham.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L1263"
+   ]
+  },
+  {
+   "date": "1997",
+   "episode": "Newman objected to Graham's teaching",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Munger recalled that Jerry Newman did not want Graham explaining their methods in class, and Graham taught anyway.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1997-berkshire-hathaway-annual-meeting.md#L1389"
+   ]
+  },
+  {
+   "date": "1998",
+   "episode": "Graham's valuation games",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett described Graham's class valuing real companies and playing games like valuing two businesses that turned out to be the same company at different dates.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1998-berkshire-hathaway-annual-meeting.md#L557"
+   ]
+  },
+  {
+   "date": "1999",
+   "episode": "A hedge fund in the 1920s",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett noted that Graham and Newman ran a classic hedge fund with a 20% profit share decades before the term was popular.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1999-berkshire-hathaway-annual-meeting.md#L117"
+   ]
+  },
+  {
+   "date": "1999",
+   "episode": "GEICO instead of the Market Street Railway",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Graham also chaired San Francisco's Market Street Railway; Buffett joked he was lucky to visit GEICO instead.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/1999-berkshire-hathaway-annual-meeting.md#L1009"
+   ]
+  },
+  {
+   "date": "2000",
+   "episode": "Thursday afternoons at Columbia",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said Graham had no need to come to Columbia once a week and did it anyway, which is why Buffett enjoys teaching students.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2000-berkshire-hathaway-annual-meeting.md#L587"
+   ]
+  },
+  {
+   "date": "2001",
+   "episode": "The dean with $6 million",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett marveled that Graham, one of the best-known investors in the world, ran a fund of about $6 million.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2001-berkshire-hathaway-annual-meeting.md#L489"
+   ]
+  },
+  {
+   "date": "2002",
+   "episode": "The letter that finally got him hired",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "After three years of pestering, Graham wrote telling Buffett to stop by next time he was in New York. Buffett was there about ten hours later and took the job on the spot.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2002-berkshire-hathaway-annual-meeting.md#L85"
+   ]
+  },
+  {
+   "date": "2002",
+   "episode": "Three bosses",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett moved to New York with a young family and worked for Ben Graham, Jerry Newman and Mickey Newman, who was in the audience.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2002-berkshire-hathaway-annual-meeting.md#L87"
+   ]
+  },
+  {
+   "date": "2003",
+   "episode": "Quantitative first, qualitative harder to teach",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said Graham focused on the numbers because qualitative judgment was harder to teach and write about.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2003-berkshire-hathaway-annual-meeting.md#L453"
+   ]
+  },
+  {
+   "date": "2004",
+   "episode": "It was all in the books",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said that despite working for and studying under Graham, everything essential was in his books.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2004-berkshire-hathaway-annual-meeting.md#L1041"
+   ]
+  },
+  {
+   "date": "2005",
+   "episode": "Reading The Intelligent Investor at 19",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "After years of charting, Buffett read Graham's book at the University of Nebraska and it changed his whole framework.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2005-berkshire-hathaway-annual-meeting.md#L139"
+   ]
+  },
+  {
+   "date": "2008",
+   "episode": "Jumping out of bed every morning",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said that in less than two years working for Graham he was eager to get to work every day.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2008-berkshire-hathaway-annual-meeting.md#L275"
+   ]
+  },
+  {
+   "date": "2009",
+   "episode": "Reading Graham-Newman's holdings",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Before he worked there, Buffett paid for copies of Graham-Newman's semiannual reports and studied every security on the list.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2009-berkshire-hathaway-annual-meeting.md#L459"
+   ]
+  },
+  {
+   "date": "2011",
+   "episode": "Graham sends Homer Dodge to Omaha",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "When Graham-Newman liquidated, Graham told investor Homer Dodge that the kid who used to work for him was OK, and Dodge joined Buffett's partnership.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2011-berkshire-hathaway-annual-meeting.md#L373"
+   ]
+  },
+  {
+   "date": "2015",
+   "episode": "Retired at 26",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said early partners reasoned that if he could retire at 26 after Graham-Newman he must be doing something right, and Graham recommended him to departing investors.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2015-berkshire-hathaway-annual-meeting.md#L1405"
+   ]
+  },
+  {
+   "date": "2017",
+   "episode": "Union Underwear in 1955",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett was at Graham-Newman when it bought Union Underwear, later Fruit of the Loom.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2017-berkshire-hathaway-annual-meeting.md#L1499"
+   ]
+  },
+  {
+   "date": "2018",
+   "episode": "Graham was not scalable",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said the dean of analysts ran only $6 million because his method could not absorb big money.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2018-berkshire-hathaway-annual-meeting.md#L1163"
+   ]
+  },
+  {
+   "date": "2020",
+   "episode": "Page 545 for the Senate",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Graham sent Buffett to the New York Public Library to dig out a quote for his 1955 testimony; Buffett remembered the page number 65 years later.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2020-berkshire-hathaway-annual-meeting.md#L299"
+   ]
+  },
+  {
+   "date": "2020",
+   "episode": "One of the three smartest people he met",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett ranked Graham among the three smartest people he had ever met.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2020-berkshire-hathaway-annual-meeting.md#L301"
+   ]
+  },
+  {
+   "date": "2022",
+   "episode": "Willing to work for nothing",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett said he did not care what Graham paid him and pestered him for three years before being hired.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2022-berkshire-hathaway-annual-meeting.md#L943"
+   ]
+  },
+  {
+   "date": "2023",
+   "episode": "Asking HarperCollins for sales figures",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett wrote to the publisher about a new edition of The Intelligent Investor; their records did not go back far enough to count total copies.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2023-berkshire-hathaway-annual-meeting.md#L915"
+   ]
+  },
+  {
+   "date": "2023",
+   "episode": "Sheepish about GEICO",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Munger said Graham was embarrassed in old age that over half his lifetime investment return came from one growth stock, GEICO.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2023-berkshire-hathaway-annual-meeting.md#L927"
+   ]
+  },
+  {
+   "date": "2017-02-27",
+   "episode": "Offering to work for free",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett told Becky Quick he offered to work for Graham for nothing after Columbia and was turned down, then tried Merrill Lynch.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/05-interviews/2017-02-27-cnbc-squawk-box-becky-quick.md#L1068"
+   ]
+  },
+  {
+   "date": "2025",
+   "episode": "Dodd treated him like a son",
+   "status": "Firsthand account · source text in companion archive",
+   "group": "Stories Buffett and Munger told about Graham",
+   "summary": "Buffett advised students that teachers love an eager student, recalling how Dodd treated him at Columbia.",
+   "sources": [
+    "https://github.com/learnzbuilds/warren-buffett-archive/blob/b5e86794315a18a43368891cbbcd4a54e7ccaff9/04-annual-meetings/2025-berkshire-hathaway-annual-meeting.md#L745"
+   ]
+  },
+  {
+   "date": "1894-05-09",
+   "episode": "Born Benjamin Grossbaum in London",
+   "status": "Reference entry",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham was born in London and came to New York with his family as an infant.",
+   "sources": [
+    "https://www.Wikipedia.com/wiki/Benjamin_Graham"
+   ]
+  },
+  {
+   "date": "1914",
+   "episode": "Columbia salutatorian turns down teaching",
+   "status": "Reference entry · reporting",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham finished Columbia at 20 and was offered teaching posts in philosophy, mathematics and English, but chose Wall Street.",
+   "sources": [
+    "https://ebsco.com/research-starters/business-and-management/benjamin-graham-investor",
+    "https://hedgefundalpha.com/benjamin-graham/"
+   ]
+  },
+  {
+   "date": "1914",
+   "episode": "Starting as a bond salesman's assistant",
+   "status": "Reporting",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "His first job was at Newburger, Henderson & Loeb, as an assistant bond salesman and chalker of prices.",
+   "sources": [
+    "https://www.fool.com/investing/how-to-invest/famous-investors/benjamin-graham"
+   ]
+  },
+  {
+   "date": "1920",
+   "episode": "Partner by 26",
+   "status": "Reporting",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "By 1920 Graham was a partner at his securities firm.",
+   "sources": [
+    "https://www.fool.com/investing/value/2006/05/02/2-things-i-learned-from-benjamin-graham.aspx"
+   ]
+  },
+  {
+   "date": "1926",
+   "episode": "Finding Northern Pipeline in ICC filings",
+   "status": "Reporting citing John Train",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Reading Interstate Commerce Commission filings, Graham found Northern Pipeline held about $95 a share in assets while trading near $65.",
+   "sources": [
+    "https://www.fool.com/investing/value/2006/10/03/2-things-i-learned-from-benjamin-graham.aspx",
+    "https://www.morningstar.in/posts/30133/1/benjamin-graham-how-to-be-an-intelligent-investor.aspx"
+   ]
+  },
+  {
+   "date": "1928-01",
+   "episode": "The Northern Pipeline proxy fight",
+   "status": "Reporting",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "After the Rockefeller Foundation brushed him off, Graham gathered proxies, won board seats and pushed the company to pay out a $50-per-share distribution.",
+   "sources": [
+    "https://www.morningstar.in/posts/30133/1/benjamin-graham-how-to-be-an-intelligent-investor.aspx",
+    "https://www.fool.com/investing/value/2006/07/25/2-things-i-learned-from-benjamin-graham.aspx"
+   ]
+  },
+  {
+   "date": "1928",
+   "episode": "First night class at Columbia",
+   "status": "Reporting",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham began lecturing at Columbia's business school in the evening in 1928; David Dodd sat in on the course.",
+   "sources": [
+    "https://qz.com/warren-buffet-value-investing-benjamin-graham"
+   ]
+  },
+  {
+   "date": "1932-06",
+   "episode": "Selling America for 50 cents on the dollar",
+   "status": "Published articles",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "At the market bottom Graham wrote in Forbes that dozens of companies traded below their cash in the bank.",
+   "sources": [
+    "https://novelinvestor.com/ben-graham-29-crash/"
+   ]
+  },
+  {
+   "date": "1946",
+   "episode": "Naming The Analysts Journal",
+   "status": "Graham's firsthand account",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham recalled in 1963 that when the New York Society of Security Analysts started a journal in 1946 they gave it the plain title The Analysts Journal.",
+   "sources": [
+    "https://jasonzweig.com/?p=3459"
+   ]
+  },
+  {
+   "date": "1948",
+   "episode": "'From then on we seemed to be very brilliant people'",
+   "status": "Graham's firsthand account · 1976 interview",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham said the GEICO purchase made his firm look brilliant afterward, and admitted that one bet did more than his whole method.",
+   "sources": [
+    "https://qz.com/warren-buffet-value-investing-benjamin-graham",
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "1951",
+   "episode": "The only A+",
+   "status": "Magazine account",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham gave Buffett the only A+ grade in his years of teaching at Columbia.",
+   "sources": [
+    "https://fhmagazine.org/financial-history-134-summer-2020/0850549001596540706/p15"
+   ]
+  },
+  {
+   "date": "1955",
+   "episode": "Before the Fulbright committee",
+   "status": "Hearing record excerpt",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham testified that the market eventually catches up with value, a mystery to him as to everyone else.",
+   "sources": [
+    "https://novelinvestor.com/graham-mysteries-stock-market/"
+   ]
+  },
+  {
+   "date": "1965",
+   "episode": "Retiring from Columbia",
+   "status": "Reporting",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham taught at Columbia until 1965, nearly four decades after his first lecture.",
+   "sources": [
+    "https://qz.com/warren-buffet-value-investing-benjamin-graham"
+   ]
+  },
+  {
+   "date": "1976-03",
+   "episode": "An hour with Mr. Graham in La Jolla",
+   "status": "Recorded interview",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Hartman Butler interviewed Graham months before his death to fill gaps his memoirs left.",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "1976-09-21",
+   "episode": "Death in Aix-en-Provence",
+   "status": "Reference entry",
+   "group": "Life episodes from reference works and reporting",
+   "summary": "Graham died at home in Aix-en-Provence at 82.",
+   "sources": [
+    "https://www.Wikipedia.com/wiki/Benjamin_Graham",
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  }
+ ]
+}
