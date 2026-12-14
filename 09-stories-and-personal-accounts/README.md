@@ -8,12 +8,13 @@ Stories Buffett and Munger told about Graham link to the exact line of the sourc
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**56 episodes** across 2 sections.
+**62 episodes** across 3 sections.
 
 ## Sections
 
 - [Stories Buffett and Munger told about Graham (41)](#stories-buffett-and-munger-told-about-graham)
 - [Life episodes from reference works and reporting (15)](#life-episodes-from-reference-works-and-reporting)
+- [Small moments: neighbors, family, coworkers, chance meetings (6)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Buffett and Munger told about Graham
 
@@ -80,3 +81,14 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1965 | Retiring from Columbia | Reporting | Graham taught at Columbia until 1965, nearly four decades after his first lecture. | [Quartz](https://qz.com/warren-buffet-value-investing-benjamin-graham) |
 | 1976-03 | An hour with Mr. Graham in La Jolla | Recorded interview | Hartman Butler interviewed Graham months before his death to fill gaps his memoirs left. | [Memorial paper](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
 | 1976-09-21 | Death in Aix-en-Provence | Reference entry | Graham died at home in Aix-en-Provence at 82. | [Wikipedia](https://www.Wikipedia.com/wiki/Benjamin_Graham) · [Memorial paper](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1930s | Bored by product talk | Kahn's account via academic paper | Kahn recalled that Graham got bored when someone tried to tell him about a company's products; he wanted the numbers. | [Duke Journal of Economics paper](https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf) |
+| 1930s | A night-school student with no degree | Reference entry · academic paper | Walter Schloss never went to college; he took Graham's night course at the New York Institute of Finance and ended up working for him for nearly ten years. | [Duke Journal of Economics paper](https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf) · [Wikipedia](https://en.wikipedia.org/wiki/Walter_Schloss) |
+| 1931 | Hiring his student Irving Kahn | Memorial paper by Kahn | Around 1931 Graham made student Irving Kahn his assistant; Graham often held back his own answer in class and had teams of four or five students work the problem. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
+| 1940s | The blue-chip lunch and Lukens Steel | Firsthand account by Walter Schloss | Schloss remembered Graham sitting through a lunch where a man pitched blue chip after blue chip; asked at the end what he liked, Graham said they were buying Lukens Steel. | [Schloss reminiscence (PDF)](http://www.grahamanddoddsville.net/wordpress/Files/Gurus/Benjamin%20Graham/Graham%20-%20A%20Reminiscence%20-%20Schloss.pdf) |
+| 1970s | Buffett and Schloss go ask Ben | Firsthand account by Walter Schloss · Lowe biography | In a bad market Buffett said to Schloss, let's go out and see Ben and ask him what he'd do, and the two former employees visited their old boss. | [Lowe biography excerpt (Scribd)](https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street) |
+| 2011 | Kahn at 106 still pushing Storage and Stability | Firsthand account by a visitor | A blogger who lunched with Kahn at 106 said the old assistant kept urging him to read Graham's Storage and Stability. | [Graham and Doddsville blog](https://www.grahamanddoddsville.net/?cat=77) |

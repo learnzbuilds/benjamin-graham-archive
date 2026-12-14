@@ -5,12 +5,12 @@ A structured Markdown index of Benjamin Graham's public record (1894–1976): bo
 ## Browse the archive
 
 - [Catalog](CATALOG.md) for every indexed talk, letter, interview and book.
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 56 episodes with verification status and sources.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 62 episodes with verification status and sources.
 
 ## Archive statistics
 
 - **Indexed documents:** 41 Markdown files with YAML frontmatter
-- **Stories:** 56 sourced episodes
+- **Stories:** 62 sourced episodes
 - **Time span:** 1926–2021
 - **Machine-readable index:** [`CATALOG.json`](CATALOG.json) and [`CATALOG.md`](CATALOG.md)
 
@@ -25,7 +25,7 @@ A structured Markdown index of Benjamin Graham's public record (1894–1976): bo
 | [`05-interviews/`](05-interviews/) | Interviews (1976) | 2 |
 | [`06-works-about-graham/`](06-works-about-graham/) | Works About Graham | 6 |
 | [`07-graham-newman/`](07-graham-newman/) | Graham-Newman and the Investment Record | 4 |
-| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 56 stories |
+| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 62 stories |
 
 ## Metadata schema (YAML frontmatter)
 

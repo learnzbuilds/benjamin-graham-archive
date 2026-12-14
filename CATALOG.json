@@ -3,7 +3,7 @@
  "author": "Benjamin Graham",
  "generated": "December 13, 2026",
  "total_documents": 41,
- "total_stories": 56,
+ "total_stories": 62,
  "by_folder": {
   "01-books": 7,
   "02-articles-and-essays": 9,
@@ -907,6 +907,67 @@
    "sources": [
     "https://www.Wikipedia.com/wiki/Benjamin_Graham",
     "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "1931",
+   "episode": "Hiring his student Irving Kahn",
+   "status": "Memorial paper by Kahn",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Around 1931 Graham made student Irving Kahn his assistant; Graham often held back his own answer in class and had teams of four or five students work the problem.",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "1940s",
+   "episode": "The blue-chip lunch and Lukens Steel",
+   "status": "Firsthand account by Walter Schloss",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Schloss remembered Graham sitting through a lunch where a man pitched blue chip after blue chip; asked at the end what he liked, Graham said they were buying Lukens Steel.",
+   "sources": [
+    "http://www.grahamanddoddsville.net/wordpress/Files/Gurus/Benjamin%20Graham/Graham%20-%20A%20Reminiscence%20-%20Schloss.pdf"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Buffett and Schloss go ask Ben",
+   "status": "Firsthand account by Walter Schloss · Lowe biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In a bad market Buffett said to Schloss, let's go out and see Ben and ask him what he'd do, and the two former employees visited their old boss.",
+   "sources": [
+    "https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street"
+   ]
+  },
+  {
+   "date": "1930s",
+   "episode": "Bored by product talk",
+   "status": "Kahn's account via academic paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Kahn recalled that Graham got bored when someone tried to tell him about a company's products; he wanted the numbers.",
+   "sources": [
+    "https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf"
+   ]
+  },
+  {
+   "date": "1930s",
+   "episode": "A night-school student with no degree",
+   "status": "Reference entry · academic paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Walter Schloss never went to college; he took Graham's night course at the New York Institute of Finance and ended up working for him for nearly ten years.",
+   "sources": [
+    "https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf",
+    "https://en.wikipedia.org/wiki/Walter_Schloss"
+   ]
+  },
+  {
+   "date": "2011",
+   "episode": "Kahn at 106 still pushing Storage and Stability",
+   "status": "Firsthand account by a visitor",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "A blogger who lunched with Kahn at 106 said the old assistant kept urging him to read Graham's Storage and Stability.",
+   "sources": [
+    "https://www.grahamanddoddsville.net/?cat=77"
    ]
   }
  ]
