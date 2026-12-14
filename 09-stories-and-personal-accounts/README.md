@@ -8,13 +8,13 @@ Stories Buffett and Munger told about Graham link to the exact line of the sourc
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**62 episodes** across 3 sections.
+**69 episodes** across 3 sections.
 
 ## Sections
 
 - [Stories Buffett and Munger told about Graham (41)](#stories-buffett-and-munger-told-about-graham)
 - [Life episodes from reference works and reporting (15)](#life-episodes-from-reference-works-and-reporting)
-- [Small moments: neighbors, family, coworkers, chance meetings (6)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (13)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Buffett and Munger told about Graham
 
@@ -86,9 +86,16 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
+| 1890s–1900s | P.S. 10 on 117th Street | Memorial paper | The family moved to New York when he was one; he went to P.S. 10 at 117th Street and St. Nicholas Avenue. | [Kahn and Milne memorial (epdf)](https://epdf.pub/benjamin-graham-the-father-of-financial-analysis.html) |
+| 1900s | Selling newspapers at 9 | Book review of a biography | After his father died and the family money ran out, Graham was selling newspapers on Manhattan streets by age 9. | [Washington Independent Review of Books](https://www.washingtonindependentreviewofbooks.com/bookreview/the-einstein-of-money-the-life-and-timeless-financial-wisdom-of-benjamin-gr) |
+| 1919 | A friend's tip on Savold Tire | Memorial paper | A friend whose syndicate had flipped Ertel Oil offered to let Graham into the next deal; Graham put $2,500 into Savold Tire, a tire-retreading venture. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
+| 1920s | A patented slide rule built on triangles | Memorial paper · biography | Graham patented several versions of a simplified protractor and a circular slide rule; one design used similar triangles instead of logarithms. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) · [Book review](https://www.washingtonindependentreviewofbooks.com/bookreview/the-einstein-of-money-the-life-and-timeless-financial-wisdom-of-benjamin-gr) |
 | 1930s | Bored by product talk | Kahn's account via academic paper | Kahn recalled that Graham got bored when someone tried to tell him about a company's products; he wanted the numbers. | [Duke Journal of Economics paper](https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf) |
 | 1930s | A night-school student with no degree | Reference entry · academic paper | Walter Schloss never went to college; he took Graham's night course at the New York Institute of Finance and ended up working for him for nearly ten years. | [Duke Journal of Economics paper](https://sites.duke.edu/djepapers/files/2016/08/bierig.pdf) · [Wikipedia](https://en.wikipedia.org/wiki/Walter_Schloss) |
 | 1931 | Hiring his student Irving Kahn | Memorial paper by Kahn | Around 1931 Graham made student Irving Kahn his assistant; Graham often held back his own answer in class and had teams of four or five students work the problem. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |
 | 1940s | The blue-chip lunch and Lukens Steel | Firsthand account by Walter Schloss | Schloss remembered Graham sitting through a lunch where a man pitched blue chip after blue chip; asked at the end what he liked, Graham said they were buying Lukens Steel. | [Schloss reminiscence (PDF)](http://www.grahamanddoddsville.net/wordpress/Files/Gurus/Benjamin%20Graham/Graham%20-%20A%20Reminiscence%20-%20Schloss.pdf) |
+| 1950s | Translating a Spanish novel without studying Spanish | Memorial paper | Without formal Spanish, Graham translated a Spanish novel into English well enough that an American publisher took it. | [Kahn and Milne memorial (epdf)](https://epdf.pub/benjamin-graham-the-father-of-financial-analysis.html) |
+| 1954 | Meeting Malou in France | Reporting · biography | When his son Newton died in France in 1954, Graham went over to handle arrangements and met Marie Louise 'Malou' Amingues; they later split the year between La Jolla and Aix-en-Provence. | [warrenbuffett.com article](https://www.warrenbuffett.com/did-buffetts-mentor-lead-an-unorthodox-life/) · [Lowe biography excerpt](https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street) |
 | 1970s | Buffett and Schloss go ask Ben | Firsthand account by Walter Schloss · Lowe biography | In a bad market Buffett said to Schloss, let's go out and see Ben and ask him what he'd do, and the two former employees visited their old boss. | [Lowe biography excerpt (Scribd)](https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street) |
 | 2011 | Kahn at 106 still pushing Storage and Stability | Firsthand account by a visitor | A blogger who lunched with Kahn at 106 said the old assistant kept urging him to read Graham's Storage and Stability. | [Graham and Doddsville blog](https://www.grahamanddoddsville.net/?cat=77) |
+| youth | Skier and tennis player | Memorial paper | In his early years Graham skied and played tennis. | [Kahn and Milne memorial (Ivey)](https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf) |

@@ -3,7 +3,7 @@
  "author": "Benjamin Graham",
  "generated": "December 13, 2026",
  "total_documents": 41,
- "total_stories": 62,
+ "total_stories": 69,
  "by_folder": {
   "01-books": 7,
   "02-articles-and-essays": 9,
@@ -968,6 +968,78 @@
    "summary": "A blogger who lunched with Kahn at 106 said the old assistant kept urging him to read Graham's Storage and Stability.",
    "sources": [
     "https://www.grahamanddoddsville.net/?cat=77"
+   ]
+  },
+  {
+   "date": "1900s",
+   "episode": "Selling newspapers at 9",
+   "status": "Book review of a biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "After his father died and the family money ran out, Graham was selling newspapers on Manhattan streets by age 9.",
+   "sources": [
+    "https://www.washingtonindependentreviewofbooks.com/bookreview/the-einstein-of-money-the-life-and-timeless-financial-wisdom-of-benjamin-gr"
+   ]
+  },
+  {
+   "date": "1920s",
+   "episode": "A patented slide rule built on triangles",
+   "status": "Memorial paper · biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Graham patented several versions of a simplified protractor and a circular slide rule; one design used similar triangles instead of logarithms.",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://www.washingtonindependentreviewofbooks.com/bookreview/the-einstein-of-money-the-life-and-timeless-financial-wisdom-of-benjamin-gr"
+   ]
+  },
+  {
+   "date": "1919",
+   "episode": "A friend's tip on Savold Tire",
+   "status": "Memorial paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "A friend whose syndicate had flipped Ertel Oil offered to let Graham into the next deal; Graham put $2,500 into Savold Tire, a tire-retreading venture.",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "Translating a Spanish novel without studying Spanish",
+   "status": "Memorial paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Without formal Spanish, Graham translated a Spanish novel into English well enough that an American publisher took it.",
+   "sources": [
+    "https://epdf.pub/benjamin-graham-the-father-of-financial-analysis.html"
+   ]
+  },
+  {
+   "date": "1890s–1900s",
+   "episode": "P.S. 10 on 117th Street",
+   "status": "Memorial paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "The family moved to New York when he was one; he went to P.S. 10 at 117th Street and St. Nicholas Avenue.",
+   "sources": [
+    "https://epdf.pub/benjamin-graham-the-father-of-financial-analysis.html"
+   ]
+  },
+  {
+   "date": "1954",
+   "episode": "Meeting Malou in France",
+   "status": "Reporting · biography",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "When his son Newton died in France in 1954, Graham went over to handle arrangements and met Marie Louise 'Malou' Amingues; they later split the year between La Jolla and Aix-en-Provence.",
+   "sources": [
+    "https://www.warrenbuffett.com/did-buffetts-mentor-lead-an-unorthodox-life/",
+    "https://www.scribd.com/document/849323820/Benjamin-Graham-on-Value-Investing-Lessons-From-the-Dean-of-Wall-Street"
+   ]
+  },
+  {
+   "date": "youth",
+   "episode": "Skier and tennis player",
+   "status": "Memorial paper",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In his early years Graham skied and played tennis.",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf"
    ]
   }
  ]
